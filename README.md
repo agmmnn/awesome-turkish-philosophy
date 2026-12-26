@@ -10,6 +10,7 @@ Liste Türkçe içeriklere öncelik verir. İngilizce tamamlayıcı kaynaklar so
 
 - [Uzmanlık projeleri ve metin arşivleri](#uzmanlık-projeleri-ve-metin-arşivleri)
 - [Bağımsız yazarlar ve araştırmacıların siteleri](#bağımsız-yazarlar-ve-araştırmacıların-siteleri)
+- [Çağdaş düşünürler](#çağdaş-düşünürler)
 - [Ansiklopediler ve başvuru kaynakları](#ansiklopediler-ve-başvuru-kaynakları)
 - [Çevrimiçi dergiler ve yazılar](#çevrimiçi-dergiler-ve-yazılar)
 - [Akademik felsefe dergileri](#akademik-felsefe-dergileri)
@@ -39,6 +40,14 @@ Liste Türkçe içeriklere öncelik verir. İngilizce tamamlayıcı kaynaklar so
 - [Filosofia](https://www.filosofia.com.tr/) — Antik Yunan okullarına, Yeni Platonculuğa, Proklos'a ve metafizik sorunlarına ilişkin bağımsız yazarların incelemeleri.
 - [Sosyal Bilimler](https://www.sosyalbilimler.org/) — Felsefeyle kesişen siyaset teorisi, eleştirel düşünce, etik ve sosyal bilimler üzerine çeviriler ve incelemeler.
 - [Hesperus is Bosphorus](https://hesperusisbosphorus.wordpress.com/) — Türkiye'den analitik felsefecilerin araştırma etkinlikleri, çağrılar ve akademik duyuruları paylaştığı kolektif blog (ağırlıklı olarak İngilizce).
+
+## Çağdaş düşünürler
+
+- [Toygar Ateş — SentezFikir](https://sentezfikir.wordpress.com/author/toygarates/) — Süreç felsefesi, ilişkisel ontoloji, modernite ve kültür eleştirisi üzerine yazılar ve çeviriler.
+- [Toygar Ateş — SentezFikir (video)](https://www.youtube.com/channel/UC0OxfnnFmicRY2JmQIlRP4A) — Felsefe, sosyal teori ve bilim üzerine söyleşiler, video denemeleri ve ilişkisel düşünceye girişler.
+- [Yalçın Koç — tómur](https://tomur.tr/dusunur/yalcin-koc) — Nazariyat, şuur, dil, matematik ve Anadolu düşüncesine ilişkin eserleri bir araya getiren düşünür sayfası.
+- [Mebadi — Yalçın Koç Özel Sayısı](https://mebadifelsefe.com/index.php/ufd/issue/view/4) — Koç’un düşüncesine, mebâdî kavramına, insan anlayışına ve dil nazariyatına odaklanan 2025 tarihli akademik özel sayı.
+- [Anadolu Nazariyatı](https://anadolunazariyati.com/) — Nazariyat, Anadolu düşüncesi ve Yalçın Koç’un felsefi kavramları üzerine araştırma ve değerlendirmeler yayımlayan dergi.
 
 ## Ansiklopediler ve başvuru kaynakları
 

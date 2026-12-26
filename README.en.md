@@ -10,6 +10,7 @@ The list prioritizes Turkish-language materials. Complementary English-language 
 
 - [Specialist projects and text archives](#specialist-projects-and-text-archives)
 - [Independent writers and researchers](#independent-writers-and-researchers)
+- [Contemporary thinkers](#contemporary-thinkers)
 - [Encyclopedias and reference works](#encyclopedias-and-reference-works)
 - [Online magazines and essays](#online-magazines-and-essays)
 - [Academic philosophy journals](#academic-philosophy-journals)
@@ -39,6 +40,14 @@ The list prioritizes Turkish-language materials. Complementary English-language 
 - [Filosofia](https://www.filosofia.com.tr/) — Independent essays on ancient Greek schools, Neoplatonism, Proclus and metaphysical questions.
 - [Sosyal Bilimler](https://www.sosyalbilimler.org/) — Translations and essays on political theory, critical thought, ethics and social sciences intersecting with philosophy.
 - [Hesperus is Bosphorus](https://hesperusisbosphorus.wordpress.com/) — Group blog by philosophers in and from Türkiye sharing analytic philosophy events, calls and academic announcements (primarily English).
+
+## Contemporary thinkers
+
+- [Toygar Ateş — SentezFikir](https://sentezfikir.wordpress.com/author/toygarates/) — Essays and translations on process philosophy, relational ontology, modernity and cultural criticism.
+- [Toygar Ateş — SentezFikir (video)](https://www.youtube.com/channel/UC0OxfnnFmicRY2JmQIlRP4A) — Interviews, video essays and introductions to relational thought across philosophy, social theory and science.
+- [Yalçın Koç — tómur](https://tomur.tr/dusunur/yalcin-koc) — Thinker profile connecting works on theoria, consciousness, language, mathematics and Anatolian thought.
+- [Mebadi — Yalçın Koç Özel Sayısı](https://mebadifelsefe.com/index.php/ufd/issue/view/4) — 2025 academic special issue on Koç’s thought, first principles, conception of humanity and theory of language.
+- [Anadolu Nazariyatı](https://anadolunazariyati.com/) — Journal publishing research and commentary on theoria, Anatolian thought and Yalçın Koç’s philosophical concepts.
 
 ## Encyclopedias and reference works
 
