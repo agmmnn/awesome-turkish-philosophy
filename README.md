@@ -8,6 +8,8 @@ Liste Türkçe içeriklere öncelik verir. İngilizce tamamlayıcı kaynaklar so
 
 ## İçindekiler
 
+- [Uzmanlık projeleri ve metin arşivleri](#uzmanlık-projeleri-ve-metin-arşivleri)
+- [Bağımsız yazarlar ve araştırmacıların siteleri](#bağımsız-yazarlar-ve-araştırmacıların-siteleri)
 - [Ansiklopediler ve başvuru kaynakları](#ansiklopediler-ve-başvuru-kaynakları)
 - [Çevrimiçi dergiler ve yazılar](#çevrimiçi-dergiler-ve-yazılar)
 - [Akademik felsefe dergileri](#akademik-felsefe-dergileri)
@@ -17,6 +19,26 @@ Liste Türkçe içeriklere öncelik verir. İngilizce tamamlayıcı kaynaklar so
 - [Kurumlar ve topluluklar](#kurumlar-ve-topluluklar)
 - [İngilizce tamamlayıcı kaynaklar](#ingilizce-tamamlayıcı-kaynaklar)
 - [Katkıda bulunma](#katkıda-bulunma)
+
+## Uzmanlık projeleri ve metin arşivleri
+
+- [Din Felsefesi](https://dinfelsefesi.com.tr/) — Din felsefesi başlıkları, araştırmacılar, kitaplar, tezler, dergiler ve akademik çalışmaların haritasını bir araya getiren dijital başvuru kaynağı.
+- [Felsefede Kadınlar](https://www.felsefedekadinlar.com.tr/turkiyede-kadin-felsefeciler) — TÜBİTAK destekli araştırma kapsamında Türkiye'de çalışan kadın felsefecileri derleyen araştırmacı veri tabanı.
+- [Türkiye Spinoza Çevresi](https://turkiyespinozacevresi.org/) — Spinoza bibliyografyası, Türkiye'de Spinoza üzerine yazılmış tezler, araştırma yazıları ve seminerler.
+- [TALİD — Türk Felsefe Tarihi](https://bisav.org.tr/trtr/TAM/Yayinlar/2/talid/182) — Osmanlı'dan Cumhuriyet'e felsefe literatürünü, çevirileri, süreli yayınları ve kurumları inceleyen tematik bibliyografik dergi sayısı.
+- [HFSA — Hukuk Felsefesi ve Sosyolojisi Arkivi](https://hfsa-sempozyum.com/) — Hukuk felsefesi ve sosyolojisi üzerine sempozyum bildirileri, tam metin kitap arşivi ve araştırmacı listesi.
+- [İslam Ahlak Düşüncesi Projesi](https://www.ilem.org.tr/proje/islam-ahlak-dusuncesi-projesi) — Klasik ahlak metinlerinin tahkik, tercüme ve kataloglanmasına odaklanan araştırma programı.
+- [SuttaCentral — Türkçe Suttalar](https://suttacentral.net/sn47.21/tr/ufukcakmakci) — Merve Ay ve Ufuk Çakmakçı tarafından çevrilen erken Budist metinlerden bir örnek; Pali kaynakları ve diğer metinler arayüzünden karşılaştırılabilir.
+
+## Bağımsız yazarlar ve araştırmacıların siteleri
+
+- [C. Cengiz Çevik](https://jimithekewl.com/) — Klasik filoloğun Antik Yunan ve Roma düşüncesi, Latince, metin çevirisi ve Stoacılık üzerine yazı arşivi.
+- [Tufan Kıymaz — Türkçe Yazılar](https://tufankiymaz.com/t%C3%BCrk%C3%A7e-yaz%C4%B1lar) — Görüngüsel bilinç, fizikselcilik, bilgi argümanı ve Stoacılık üzerine akademik ve popüler yazıların kişisel bibliyografyası.
+- [Metin Bal — Yayınlar](https://metinbalorg.wordpress.com/yayinlar/) — Heidegger, Hegel, Deleuze, estetik ve Avrupa felsefesine ilişkin özgün çalışmalar ve çeviri künyeleri.
+- [Felsefe Arşivi — Necdet Ersöz](https://necdetersozfelsefe.blogspot.com/) — Aristoteles mantığı, mantık tarihi, hermeneutik ve teoloji üzerine uzun kişisel incelemeler.
+- [Filosofia](https://www.filosofia.com.tr/) — Antik Yunan okullarına, Yeni Platonculuğa, Proklos'a ve metafizik sorunlarına ilişkin bağımsız yazarların incelemeleri.
+- [Sosyal Bilimler](https://www.sosyalbilimler.org/) — Felsefeyle kesişen siyaset teorisi, eleştirel düşünce, etik ve sosyal bilimler üzerine çeviriler ve incelemeler.
+- [Hesperus is Bosphorus](https://hesperusisbosphorus.wordpress.com/) — Türkiye'den analitik felsefecilerin araştırma etkinlikleri, çağrılar ve akademik duyuruları paylaştığı kolektif blog (ağırlıklı olarak İngilizce).
 
 ## Ansiklopediler ve başvuru kaynakları
 
@@ -50,6 +72,11 @@ Liste Türkçe içeriklere öncelik verir. İngilizce tamamlayıcı kaynaklar so
 - [ViraVerita E-Dergi](https://dergipark.org.tr/tr/pub/viraverita) — Felsefe ve sosyal bilimlerde disiplinlerarası akademik araştırmalar.
 - [Kutadgubilig](https://kutadgubilig.com/) — Felsefe, mantık, bilim tarihi ve bilim araştırmalarına yönelik akademik dergi.
 - [Posseible](https://posseible.org/) — Felsefe araştırmalarını yayımlayan açık erişimli hakemli dergi.
+- [Nazariyat](https://www.nazariyat.org/) — İslam felsefesi, mantık, matematik ve bilim tarihi üzerine Türkçe ve İngilizce akademik araştırmalar.
+- [ETHOS](https://ethosfelsefe.com/) — Felsefe ile toplumsal bilimleri birleştiren hakemli dergi; ontoloji, etik ve siyaset felsefesi üzerine araştırmalar.
+- [Din ve Felsefe Araştırmaları](https://dergipark.org.tr/tr/pub/udfad) — Din felsefesinin ontolojik, epistemolojik ve etik problemleri üzerine hakemli araştırmalar ve çeviriler.
+- [Türkiye Biyoetik Dergisi](https://dergipark.org.tr/tr/pub/turbietderg) — Tıp etiği, biyoteknoloji ve yaşam bilimlerinin değer sorunlarına odaklanan açık erişimli dergi.
+- [Uygulamalı Felsefe Dergisi](https://dergi.uygulamalifelsefedernegi.org/index.php/dergi/tr/about/index) — Teknoloji etiği, çevre felsefesi, eğitim felsefesi ve kamusal akıl üzerine uzmanlık dergisi.
 
 ## Dersler ve eğitim materyalleri
 
@@ -70,6 +97,10 @@ Liste Türkçe içeriklere öncelik verir. İngilizce tamamlayıcı kaynaklar so
 - [Filozofun Yolu](https://www.youtube.com/channel/UCJ-qecjgNt1sN3zE3aFKWIQ) — Felsefe tarihini lisans düzeyine paralel bir sırayla anlatan podcast arşivi.
 - [Öncül Analitik Felsefe — Video](https://www.youtube.com/channel/UCP3DvYGRQKqiJG8-gtZAESg) — Analitik felsefe, etik, epistemoloji ve din felsefesi üzerine seminerler ve söyleşiler.
 - [Fularsız Entellik](https://fularsizentellik.com/podcast) — Eleştirel düşünce, etik ve felsefeyle kesişen disiplinlerarası konular üzerine podcast.
+- [Nebuch](https://www.youtube.com/@Nebuch) — Doğan Çetin'in ontoloji, epistemoloji, bilim, matematik, sibernetik ve kültür üzerine kişisel video blogu.
+- [C. Cengiz Çevik — Video](https://www.youtube.com/channel/UCL-4VucgCNLJ6mFtYUcBVvg) — Stoa felsefesi, Seneca, Roma düşüncesi ve klasik metinlerin okunması üzerine dersler.
+- [Umut Eldem](https://www.youtube.com/channel/UCXLeyV7_Bl12zHfXwKrJpEg) — Hegel'in Tinin Fenomenolojisi dahil klasik felsefe metinlerinin bölüm bölüm yakın okumaları.
+- [Ahmet Soysal — Fenomenoloji ve Açılımları](https://www.youtube.com/watch?v=S4SAku1IihU) — İstanbul Edebiyat Evi'nde Husserl üzerine düzenlenen fenomenoloji konuşma dizisinin ilk kaydı.
 
 ## Araştırma, tez ve dijital kütüphaneler
 
@@ -90,7 +121,10 @@ Liste Türkçe içeriklere öncelik verir. İngilizce tamamlayıcı kaynaklar so
 - [İlmi Etüdler Derneği (İLEM)](https://www.ilem.org.tr/) — İslâm düşüncesi ve beşerî bilimlere yönelik eğitim, araştırma ve yayın faaliyetleri.
 - [Boğaziçi Üniversitesi Felsefe Topluluğu](https://linktr.ee/bufet) — Öğrencilerin yürüttüğü okuma grupları ve felsefe etkinlikleri.
 - [Hacettepe Üniversitesi Felsefe Topluluğu](https://topluluklar.hacettepe.edu.tr/topluluklar/felsefe-toplulugu) — Öğrenci topluluğunun seminerleri, tartışmaları ve kültürel etkinlikleri.
-- [Türkiye Fenomenoloji Topluluğu](https://fenomenoloji.org.tr/hakkimizda) — Fenomenoloji araştırmaları, konferanslar ve Türkçe literatür üzerine çalışmalar.
+- [Türkiye Fenomenoloji Topluluğu](https://www.felsefecilerdernegi.org.tr/iii-turkiye-fenomenoloji-toplulugu-konferansi-fenomenoloji-ve-elestiri-deneyimin-sinirlarinda-felsefe/) — Fenomenoloji araştırmaları, konferanslar ve Türkçe literatür üzerine çalışmalar.
+- [Mantık Derneği](https://mantik.org.tr/) — Mantık çalıştayları, yaz okulları ve felsefi mantıkla ilişkili akademik yayınlar.
+- [Mantık Araştırmaları Derneği](https://mantik.tr/) — Mantığı felsefe, bilgisayar bilimi, matematik ve bilişsel bilimlerle buluşturan disiplinlerarası araştırma ve eğitim topluluğu.
+- [Türkiye Kadın Felsefeciler Topluluğu (SWIP-TR)](https://swip-tr.weebly.com/) — Kadın felsefeciler arasında akademik dayanışma, konferanslar ve araştırma ağı.
 
 <a name="ingilizce-tamamlayıcı-kaynaklar"></a>
 

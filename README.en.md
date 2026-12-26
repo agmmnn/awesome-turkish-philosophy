@@ -8,6 +8,8 @@ The list prioritizes Turkish-language materials. Complementary English-language 
 
 ## Contents
 
+- [Specialist projects and text archives](#specialist-projects-and-text-archives)
+- [Independent writers and researchers](#independent-writers-and-researchers)
 - [Encyclopedias and reference works](#encyclopedias-and-reference-works)
 - [Online magazines and essays](#online-magazines-and-essays)
 - [Academic philosophy journals](#academic-philosophy-journals)
@@ -17,6 +19,26 @@ The list prioritizes Turkish-language materials. Complementary English-language 
 - [Institutions and communities](#institutions-and-communities)
 - [Complementary English-language resources](#complementary-english-language-resources)
 - [Contributing](#contributing)
+
+## Specialist projects and text archives
+
+- [Din Felsefesi](https://dinfelsefesi.com.tr/) — Digital reference bringing together philosophy of religion topics, researchers, books, theses, journals and a research map.
+- [Felsefede Kadınlar](https://www.felsefedekadinlar.com.tr/turkiyede-kadin-felsefeciler) — Directory of women philosophers working in Türkiye, developed through a TÜBİTAK-funded research project.
+- [Türkiye Spinoza Çevresi](https://turkiyespinozacevresi.org/) — Spinoza bibliography, theses written in Türkiye, research essays and seminars.
+- [TALİD — Türk Felsefe Tarihi](https://bisav.org.tr/trtr/TAM/Yayinlar/2/talid/182) — Themed bibliographic issue covering philosophy literature, translations, journals and institutions from the Ottoman period to the Republic.
+- [HFSA — Hukuk Felsefesi ve Sosyolojisi Arkivi](https://hfsa-sempozyum.com/) — Symposium papers, full-text proceedings archive and researcher directory for philosophy and sociology of law.
+- [İslam Ahlak Düşüncesi Projesi](https://www.ilem.org.tr/proje/islam-ahlak-dusuncesi-projesi) — Research program focused on critical editing, translation and cataloguing of classical ethical texts.
+- [SuttaCentral — Türkçe Suttalar](https://suttacentral.net/sn47.21/tr/ufukcakmakci) — Example of early Buddhist texts translated by Merve Ay and Ufuk Çakmakçı, with Pali sources and other texts accessible through the interface.
+
+## Independent writers and researchers
+
+- [C. Cengiz Çevik](https://jimithekewl.com/) — Classical philologist's archive of writings on Greek and Roman thought, Latin, translation and Stoicism.
+- [Tufan Kıymaz — Türkçe Yazılar](https://tufankiymaz.com/t%C3%BCrk%C3%A7e-yaz%C4%B1lar) — Personal bibliography of academic and popular writings on phenomenal consciousness, physicalism, the knowledge argument and Stoicism.
+- [Metin Bal — Yayınlar](https://metinbalorg.wordpress.com/yayinlar/) — Original research and translation records on Heidegger, Hegel, Deleuze, aesthetics and European philosophy.
+- [Felsefe Arşivi — Necdet Ersöz](https://necdetersozfelsefe.blogspot.com/) — Long-form personal studies of Aristotelian logic, the history of logic, hermeneutics and theology.
+- [Filosofia](https://www.filosofia.com.tr/) — Independent essays on ancient Greek schools, Neoplatonism, Proclus and metaphysical questions.
+- [Sosyal Bilimler](https://www.sosyalbilimler.org/) — Translations and essays on political theory, critical thought, ethics and social sciences intersecting with philosophy.
+- [Hesperus is Bosphorus](https://hesperusisbosphorus.wordpress.com/) — Group blog by philosophers in and from Türkiye sharing analytic philosophy events, calls and academic announcements (primarily English).
 
 ## Encyclopedias and reference works
 
@@ -50,6 +72,11 @@ The list prioritizes Turkish-language materials. Complementary English-language 
 - [ViraVerita E-Dergi](https://dergipark.org.tr/tr/pub/viraverita) — Interdisciplinary academic research in philosophy and social sciences.
 - [Kutadgubilig](https://kutadgubilig.com/) — Academic journal covering philosophy, logic, history of science and scientific research.
 - [Posseible](https://posseible.org/) — Open-access peer-reviewed journal publishing philosophical research.
+- [Nazariyat](https://www.nazariyat.org/) — Turkish and English scholarship on Islamic philosophy, logic, mathematics and history of science.
+- [ETHOS](https://ethosfelsefe.com/) — Peer-reviewed journal connecting philosophy and social sciences with research in ontology, ethics and political philosophy.
+- [Din ve Felsefe Araştırmaları](https://dergipark.org.tr/tr/pub/udfad) — Peer-reviewed research and translations on ontological, epistemological and ethical questions in philosophy of religion.
+- [Türkiye Biyoetik Dergisi](https://dergipark.org.tr/tr/pub/turbietderg) — Open-access journal addressing value questions in medical ethics, biotechnology and life sciences.
+- [Uygulamalı Felsefe Dergisi](https://dergi.uygulamalifelsefedernegi.org/index.php/dergi/tr/about/index) — Specialist journal on technology ethics, environmental philosophy, philosophy of education and public reason.
 
 ## Courses and teaching materials
 
@@ -70,6 +97,10 @@ The list prioritizes Turkish-language materials. Complementary English-language 
 - [Filozofun Yolu](https://www.youtube.com/channel/UCJ-qecjgNt1sN3zE3aFKWIQ) — Podcast archive teaching the history of philosophy in a sequence comparable to undergraduate study.
 - [Öncül Analitik Felsefe — Video](https://www.youtube.com/channel/UCP3DvYGRQKqiJG8-gtZAESg) — Seminars and interviews on analytic philosophy, ethics, epistemology and philosophy of religion.
 - [Fularsız Entellik](https://fularsizentellik.com/podcast) — Podcast on critical thinking, ethics and interdisciplinary topics intersecting with philosophy.
+- [Nebuch](https://www.youtube.com/@Nebuch) — Doğan Çetin's personal video blog exploring ontology, epistemology, science, mathematics, cybernetics and culture.
+- [C. Cengiz Çevik — Video](https://www.youtube.com/channel/UCL-4VucgCNLJ6mFtYUcBVvg) — Lectures on Stoic philosophy, Seneca, Roman thought and readings of classical texts.
+- [Umut Eldem](https://www.youtube.com/channel/UCXLeyV7_Bl12zHfXwKrJpEg) — Section-by-section close readings of classical philosophical texts, including Hegel's Phenomenology of Spirit.
+- [Ahmet Soysal — Fenomenoloji ve Açılımları](https://www.youtube.com/watch?v=S4SAku1IihU) — First recording of a phenomenology lecture series at İstanbul Edebiyat Evi, focusing on Husserl.
 
 ## Research, theses and digital libraries
 
@@ -90,7 +121,10 @@ The list prioritizes Turkish-language materials. Complementary English-language 
 - [İlmi Etüdler Derneği (İLEM)](https://www.ilem.org.tr/) — Education, research and publishing in Islamic thought and the humanities.
 - [Boğaziçi Üniversitesi Felsefe Topluluğu](https://linktr.ee/bufet) — Student-led reading groups and philosophy events.
 - [Hacettepe Üniversitesi Felsefe Topluluğu](https://topluluklar.hacettepe.edu.tr/topluluklar/felsefe-toplulugu) — Student society seminars, discussions and cultural events.
-- [Türkiye Fenomenoloji Topluluğu](https://fenomenoloji.org.tr/hakkimizda) — Phenomenological research, conferences and work on Turkish-language literature.
+- [Türkiye Fenomenoloji Topluluğu](https://www.felsefecilerdernegi.org.tr/iii-turkiye-fenomenoloji-toplulugu-konferansi-fenomenoloji-ve-elestiri-deneyimin-sinirlarinda-felsefe/) — Phenomenological research, conferences and work on Turkish-language literature.
+- [Mantık Derneği](https://mantik.org.tr/) — Logic workshops, summer schools and scholarly publications related to philosophical logic.
+- [Mantık Araştırmaları Derneği](https://mantik.tr/) — Interdisciplinary research and education community connecting logic with philosophy, computer science, mathematics and cognitive science.
+- [Türkiye Kadın Felsefeciler Topluluğu (SWIP-TR)](https://swip-tr.weebly.com/) — Academic support network, conferences and research community for women philosophers in Türkiye.
 
 ## Complementary English-language resources
 
